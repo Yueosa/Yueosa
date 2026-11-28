@@ -1,8 +1,8 @@
-<center>
+<div align="center">
 
 # | ❝ Yueosa ❞
 
-</center>
+</div>
 
 <p align="center">
   <img alt="QQ: 1303028790" src="https://img.shields.io/badge/QQ-1303028790-12B7F5?style=for-the-badge&amp;logo=qq&amp;logoColor=white">
