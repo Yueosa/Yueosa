@@ -1,119 +1,39 @@
-### | ❝ 被你读到的这一页 ❞
+<center>
 
-> 🌸
-> 有些人注定行走于消逝的路途，执念于未能久留的痕迹；  
-> 我在梦中徘徊，试图触碰那虚无中残存的温度, 留恋那些真实而稍纵即逝的瞬间。
+# | ❝ Yueosa ❞
 
-我写下了很多博客, 代码, 文档 ...
+</center>
 
-他们像是一封封没有收件人的信, 我不知道谁会读到, 也不知道是否真的会有人读到, 但我还是很认真的写着
+<p align="center">
+  <img alt="QQ: 1303028790" src="https://img.shields.io/badge/QQ-1303028790-12B7F5?style=for-the-badge&amp;logo=qq&amp;logoColor=white">
+  <a href="https://space.bilibili.com/433677987"><img alt="Bilibili: Sakurine" src="https://img.shields.io/badge/Sakurine-FB7299?style=for-the-badge&amp;logo=bilibili&amp;logoColor=white"></a>
+  <a href="https://x.com/Yosa04942475621"><img alt="X: 恋" src="https://img.shields.io/badge/%E6%81%8B-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a>
+  <a href="mailto:yichengxin7@gmail.com"><img alt="Email: yichengxin7@gmail.com" src="https://img.shields.io/badge/Email-me-0078D4?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://blog.yeastar.xin/"><img alt="博客：YukiLog" src="https://img.shields.io/badge/Blog-YukiLog-C45A8D?style=for-the-badge&amp;logo=data%3Aimage%2Fwebp%3Bbase64%2CUklGRoIAAABXRUJQVlA4IHYAAACwAgCdASoOAA4AAQAcJZQCdAYv12w%2F%2BaY%2FMklrvwAA%2Fv9iTKCeZgKqfNd6jIS3gi7NKl4SYxBZ3rIsAWwD4IvAhEpozrZRJ8%2BZ2qollxlgMznQ%2Fd6wjv%2B2tPXea3FsEIA8Ik9A4SR0LvUu4tPqTNF1s5K%2BAAAA"></a>
+</p>
 
-
-
----
-
-
-
-
-<img align="right" src="https://raw.githubusercontent.com/Yueosa/Yueosa/main/Qianxiao.jpg" width="37%">
-
-### | 总在 ![学习](https://img.shields.io/badge/学习-000000?style=flat-square&labelColor=ffffff&color=000000) ，也总在 ![迷路](https://img.shields.io/badge/迷路-e91e63?style=flat-square&labelColor=ffffff&color=e91e63)
-
->  这里记录着我走过的路。
->
-> 如果你能从这些代码、文字与痕迹里看见我，
-> 那便已经足够
-
-喜欢研究那些藏在表面之下的东西
-
-从 Rust、Linux、数电, 到 Minecraft 里的 CPU
-
-我总觉得, 理解一件事是如何诞生的
-比单纯学会使用它更有趣
-
-也许正因如此, 我总在重复造轮子
-
-把很多时间花在没人会注意到的地方
-
-<br/>
+<p align="right"> —— 如果你能从这些代码、文字与痕迹里看见我, 那便已经足够</p>
 
 ---
 
+<img src="./Yueosa.png" alt="Yueosa 的主页图片" width="100%">
 
-![小恋的常用语言](https://github-stats-extended.vercel.app/api/top-langs/?username=Yueosa&layout=compact&langs_count=12&hide=html,Jupyter%20Notebook,MATLAB&theme=transparent&title_color=ff8ab3&text_color=f06292)
+喜欢研究那些藏在表面之下的东西, 思考存在的意义, 例如:
 
-<br/>
+* 从 操作系统 到 CPU 和 逻辑门, 最后在 Minecraft 里自己造一个玩玩
+* 不使用框架完成一个全栈系统 / 手写一个软件需要使用的全部应用层协议
+* 甚至是手写 json / toml 文件解析器, 数据库与后端通信的 orm 层
 
-![小恋的 GitHub 统计](https://github-stats-extended.vercel.app/api?username=Yueosa&show_icons=true&include_all_commits=true&theme=transparent&title_color=ff8ab3&text_color=f06292&icon_color=ffb3d9)
+我总觉得, 理解一件事是如何诞生的, 并亲手创造他, 比单纯看着课本学会它更有趣
 
+也许正因如此, 我总在无限递归造轮子, 把很多时间花在别人觉得没有意义的地方
 
----
+> 嘛, 以上都是夸大了说的, 我只是一个出生在小地方的普通人, 日复一日年复一年的, 给自己找点事情做
 
-
-<details>
-<summary><strong>| 🛠️ 技术经验</strong></summary>
-
-> 有经验不等于精通  
-> 学得越深，越知道自己的无能
-
----
-
-### | 🧾 Languages
-[![My Skills](https://skillicons.dev/icons?i=python,c,rust,bash,md&theme=light)](https://skillicons.dev)  
-[![My Skills](https://skillicons.dev/icons?i=html,css,scss,js,ts&theme=light)](https://skillicons.dev)  
-
----
-
-### | 🔧 Frameworks & Tools
-[![My Skills](https://skillicons.dev/icons?i=flask,fastapi,nuxt,vue&theme=light)](https://skillicons.dev)  
-[![My Skills](https://skillicons.dev/icons?i=git,vscode,vim&theme=light)](https://skillicons.dev)  
-<img src="https://img.shields.io/badge/Valaxy-Blog_Framework-42b883?style=flat-square" height="28" />  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="28" />
-
----
-
-### | 💾 Databases & Services
-[![My Skills](https://skillicons.dev/icons?i=mysql,sqlite,postgres,github&theme=light)](https://skillicons.dev)
-
----
-
-</details>
-
-<br>
-
-<details>
-<summary><strong>| 💻 设备</strong></summary>
-
-[![Intel](https://img.shields.io/badge/Intel_Core_i5--12450H-0071C5?style=flat-square&logo=intel&logoColor=white)](https://www.intel.com)  [![NVIDIA](https://img.shields.io/badge/RTX_4060_Laptop-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://www.nvidia.com)  [![RAM](https://img.shields.io/badge/16GB-RAM-555555?style=flat-square)]()
-
-### | 🧠 系统结构
-[![Arch](https://skillicons.dev/icons?i=arch,wayland&theme=light)](https://skillicons.dev)  
-
----
-
-### | 🎮 日常游戏系统
-[![Windows 11](https://img.shields.io/badge/Windows_11-0078D6?style=flat-square&logo=windows11&logoColor=white)](https://www.microsoft.com/windows)  [![Steam](https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white)](https://store.steampowered.com)
-
-喜欢在静谧中深入一段旅程，
-
-![Monster Hunter](https://img.shields.io/badge/怪物猎人_世界%20%26%20荒野-5c5c5c?style=flat-square&logo=capcom&logoColor=white)  ![Hollow Knight](https://img.shields.io/badge/空洞骑士-1E1E1E?style=flat-square)  ![Silksong](https://img.shields.io/badge/空洞骑士_丝之歌-2C2C2C?style=flat-square)  ![Ori](https://img.shields.io/badge/Ori%20Series-6C4EC6?style=flat-square&logo=xbox&logoColor=white)  
-![Stellaris](https://img.shields.io/badge/群星-000000?style=flat-square&logo=paradoxinteractive&logoColor=white)  ![Terraria](https://img.shields.io/badge/Terraria-5DA85D?style=flat-square)  ![Minecraft](https://img.shields.io/badge/Minecraft_HMCL-009688?style=flat-square&logo=minecraft&logoColor=white)
-
-也会偶尔陷进某段温柔而疯狂的故事——
-
-![近月少女的礼仪](https://img.shields.io/badge/近月少女的礼仪-FC8EAC?style=flat-square)  ![死馆](https://img.shields.io/badge/死馆-3E3A39?style=flat-square)  ![异想魅惑](https://img.shields.io/badge/异想魅惑-8E44AD?style=flat-square)  ![美少女万华镜](https://img.shields.io/badge/美少女万华镜_一-2C3E50?style=flat-square)
-
----
-
-### 📱 移动设备 & 外设
-[![OPPO](https://img.shields.io/badge/OPPO_Reno_ACE-009688?style=flat-square&logo=oppo&logoColor=white)](https://www.oppo.com)  [![OnePlus](https://img.shields.io/badge/OnePlus_Pad-EB0029?style=flat-square&logo=oneplus&logoColor=white)](https://www.oneplus.com)  [![Edifier](https://img.shields.io/badge/Edifier_WNB820-000000?style=flat-square)](https://www.edifier.com)  [![Keyboard](https://img.shields.io/badge/前行者_X87_Ultra-FF69B4?style=flat-square)]()
-
-</details>
-
-
-### | 留给那些 ![注定](https://img.shields.io/badge/注定-2c2c2c?style=flat-square&labelColor=2c2c2c&color=9e9e9e) 与 ![我](https://img.shields.io/badge/我-000000?style=flat-square&labelColor=ffffff&color=000000) ~~相遇~~ 的 ![你](https://img.shields.io/badge/你-e91e63?style=flat-square&labelColor=ffffff&color=e91e63) ✉️
-
-
-[![Bilibili](https://img.shields.io/badge/Sakurine-FB7299.svg?style=for-the-badge&logo=Bilibili&logoColor=white)](https://space.bilibili.com/433677987) [![Twitter](https://img.shields.io/badge/@Yosa04942475621-1DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://x.com/Yosa04942475621) [![Email](https://img.shields.io/badge/Email-me-0078D4?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:yichegnxin7@gmail.com)
+<p align="center">
+  <img alt="小恋的常用语言" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yueosa&amp;layout=donut&amp;hide=html,Jupyter%20Notebook,MATLAB&amp;theme=transparent&amp;title_color=ff8ab3&amp;text_color=f06292" width="49%" align="top">
+  <img alt="小恋的 GitHub 统计" src="https://github-stats-extended.vercel.app/api?username=Yueosa&amp;show_icons=true&amp;include_all_commits=true&amp;theme=transparent&amp;title_color=ff8ab3&amp;text_color=f06292&amp;icon_color=ffb3d9&amp;card_width=390&amp;line_height=32" width="49%" align="top">
+</p>
 
 ---
 
