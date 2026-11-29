@@ -32,7 +32,7 @@
 
 <p align="center">
   <img alt="小恋的常用语言" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yueosa&amp;layout=donut&amp;hide=html,Jupyter%20Notebook,MATLAB&amp;theme=transparent&amp;title_color=ff8ab3&amp;text_color=f06292" width="49%" align="top">
-  <img alt="小恋的 GitHub 统计" src="https://github-stats-extended.vercel.app/api?username=Yueosa&amp;show_icons=true&amp;include_all_commits=true&amp;theme=transparent&amp;title_color=ff8ab3&amp;text_color=f06292&amp;icon_color=ffb3d9&amp;card_width=390&amp;line_height=32" width="49%" align="top">
+  <img alt="小恋的 GitHub 统计" src="https://github-stats-extended.vercel.app/api?username=Yueosa&amp;show_icons=true&amp;include_all_commits=true&amp;hide=contribs&amp;show=prs_merged&amp;theme=transparent&amp;title_color=ff8ab3&amp;text_color=f06292&amp;icon_color=ffb3d9&amp;card_width=390&amp;line_height=32" width="49%" align="top">
 </p>
 
 ---
